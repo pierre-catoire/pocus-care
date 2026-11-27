@@ -1,0 +1,171 @@
+{
+ "parts": [
+  {
+   "part": "Ultrasound physics",
+   "slug": "physics",
+   "zip": "physics.zip",
+   "zip_bytes": 423845,
+   "chapters": [
+    {
+     "file": "01-nature-of-ultrasounds.html",
+     "title": "What is an ultrasound?"
+    },
+    {
+     "file": "02-image-formation.html",
+     "title": "Image formation and modes"
+    },
+    {
+     "file": "03-probes.html",
+     "title": "Probes"
+    },
+    {
+     "file": "04-artifacts.html",
+     "title": "Artifacts"
+    },
+    {
+     "file": "05-adverse-effects.html",
+     "title": "Safety and Adverse Effects of Ultrasound"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">After completing this chapter, learners will be able to:</p>\n<ul>\n<li>Describe the physical properties of ultrasound waves, including frequency, wavelength, propagation speed, and acoustic impedance.</li>\n<li>Explain how ultrasound waves are generated, transmitted through tissues, reflected, scattered, attenuated, and received by the transducer.</li>\n<li>Explain how ultrasound systems convert returning echoes into diagnostic images in B-mode and M-mode imaging.</li>\n<li>Predict how changes in ultrasound frequency and tissue characteristics affect image penetration and spatial resolution.</li>\n<li>Identify common ultrasound artifacts and explain the physical mechanisms responsible for their occurrence.</li>\n<li>Interpret selected ultrasound images by distinguishing normal anatomical structures from common artifacts.</li>\n<li>Describe the biological effects of diagnostic ultrasound and apply the ALARA (As Low As Reasonably Achievable) principle during ultrasound examinations.</li>\n</ul>\n</div>\n"
+  },
+  {
+   "part": "Settings, orientation and manipulation",
+   "slug": "orientation",
+   "zip": "orientation.zip",
+   "zip_bytes": 243657,
+   "chapters": [
+    {
+     "file": "01-patient-position.html",
+     "title": "Positioning the patient"
+    },
+    {
+     "file": "02-device-settings.html",
+     "title": "Device settings"
+    },
+    {
+     "file": "03-orientation.html",
+     "title": "Orientation"
+    },
+    {
+     "file": "04-probe-movements.html",
+     "title": "Probe Movements"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">After completing this chapter, the learner will be able to:</p>\n<ul>\n<li>Position themself and the patient adequately</li>\n<li>Use maneuvers to optimise image quality</li>\n<li>Set the essential device settings appropriately: depth, width, gain, Time Gain Compensation (TGC), focal distance</li>\n<li>Position the probe in order to obtain the best view using elementary movements: sliding, rocking, rotation</li>\n</ul>\n</div>\n"
+  },
+  {
+   "part": "Abdomen",
+   "slug": "abdomen",
+   "zip": "abdomen.zip",
+   "zip_bytes": 1647998,
+   "chapters": [
+    {
+     "file": "01-fast-concept.html",
+     "title": "Ultrasound for Abdominal Trauma: the FAST Protocol"
+    },
+    {
+     "file": "02-fast-windows.html",
+     "title": "How to Perform a FAST Examination"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">Learning objectives</p>\n<p>After completing this chapter, learners will be able to:</p>\n<ul>\n<li>Explain the indications and limitations of the FAST examination.</li>\n<li>Obtain all standard FAST views.</li>\n<li>Recognize normal anatomy in each view.</li>\n<li>Identify free intraperitoneal and pericardial fluid.</li>\n<li>Interpret FAST findings according to the clinical context.</li>\n<li>Recognize common pitfalls and avoid frequent mistakes.</li>\n</ul>\n</div>\n"
+  },
+  {
+   "part": "Heart",
+   "slug": "heart",
+   "zip": "heart.zip",
+   "zip_bytes": 5365771,
+   "chapters": [
+    {
+     "file": "01-heart-views.html",
+     "title": "Standard cardiac ultrasound views"
+    },
+    {
+     "file": "02-lvef-assessment.html",
+     "title": "Assessing the Left Ventricular Ejection Fraction"
+    },
+    {
+     "file": "03-ivc.html",
+     "title": "Inferior Vena Cava"
+    },
+    {
+     "file": "04-acute-cor-pulmonale.html",
+     "title": "Acute Cor Pulmonale"
+    },
+    {
+     "file": "05-pericardial-effusion.html",
+     "title": "Pericardial Effusion"
+    },
+    {
+     "file": "06-synthesis.html",
+     "title": "Synthesis"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">Learning objectives</p>\n<p>After completing this chapter, learners will be able to:</p>\n<ul>\n<li>Explain the indications and limitations of point-of-care ultrasound cardiac examination.</li>\n<li>Obtain all standard transthoracic views</li>\n<li>Recognize normal anatomy in each view.</li>\n<li>Identify:\n<ul>\n<li>mild and severe alteration left ventricle ejection fraction using visual semi-quantitative assessment, EPSS and MAPSE</li>\n<li>pericardial effusion and consequences on right ventricle</li>\n<li>increased intravascular volume using vena cava diameter and respiratory variation</li>\n<li>signs of acute cor pulmonare</li>\n</ul></li>\n<li>Interpret findings according to the clinical context.</li>\n<li>Recognize common pitfalls and avoid frequent mistakes.</li>\n</ul>\n<p>Note that the use of doppler imaging (including colour, pulsed, continuous and tissue) is out of the scope of this chapter.</p>\n</div>\n"
+  },
+  {
+   "part": "Lungs",
+   "slug": "lungs",
+   "zip": "lungs.zip",
+   "zip_bytes": 1125562,
+   "chapters": [
+    {
+     "file": "01-lung-views.html",
+     "title": "Standard Lung Views"
+    },
+    {
+     "file": "02-lung-semeiology.html",
+     "title": "Lung Ultrasound Semeiology"
+    },
+    {
+     "file": "03-pathological-features.html",
+     "title": "Pathological features and algorithm"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">Learning objectives</p>\n<p>After completing this chapter, learners will be able to:</p>\n<ul>\n<li>Explain the indications and limitations of point-of-care ultrasound lung examination.</li>\n<li>Identify and interpret typical lung ultrasound signs and artifacts including:\n<ul>\n<li>A-lines</li>\n<li>B-lines</li>\n<li>Lung sliding</li>\n<li>Lung pulse</li>\n<li>Lung point</li>\n<li>Spine sign</li>\n<li>Lung condensation</li>\n</ul></li>\n<li>Identify features of common pulmonary conditions including\n<ul>\n<li>Pneumothorax</li>\n<li>Pleural effusion</li>\n<li>Interstitial edema, including hydrostatic edema and pneumonia</li>\n</ul></li>\n</ul>\n</div>\n"
+  },
+  {
+   "part": "Bones and soft tissues",
+   "slug": "bones-soft-tissues",
+   "zip": "bones-soft-tissues.zip",
+   "zip_bytes": 1258251,
+   "chapters": [
+    {
+     "file": "01-foreign-bodies.html",
+     "title": "Foreign Bodies"
+    },
+    {
+     "file": "02-bones.html",
+     "title": "Bone Fractures"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">Learning objectives</p>\n<p>After completing this chapter, learners will be able to:</p>\n<ul>\n<li>Identify and localise foreign bodies in soft tissues</li>\n<li>Identify long-bones diaphyseal fractures</li>\n</ul>\n</div>\n"
+  },
+  {
+   "part": "Vessels and vascular procedures",
+   "slug": "vascular",
+   "zip": "vascular.zip",
+   "zip_bytes": 74830,
+   "chapters": [
+    {
+     "file": "01-identifying-vessels.html",
+     "title": "Identifying Vessels"
+    },
+    {
+     "file": "02-venous-thrombosis.html",
+     "title": "Venous Thrombosis"
+    },
+    {
+     "file": "03-ultrasound-guided-catheter-insertion.html",
+     "title": "Ultrasound-guided Catheter Insertion"
+    }
+   ],
+   "objectives_html": "<div class=\"mh-callout mh-callout-tip\"><p class=\"mh-callout-title\">Learning objectives</p>\n<p>After completing this chapter, learners will be able to:</p>\n<ul>\n<li>Identify and localise arteries and veins</li>\n<li>Identify deep vein thrombosis</li>\n<li>Guide catheter insertion in vessels using in-plane, out-of-plane and oblique approaches</li>\n</ul>\n</div>\n"
+  }
+ ],
+ "welcome": {
+  "title": "index",
+  "file": "welcome/welcome.html"
+ }
+}
