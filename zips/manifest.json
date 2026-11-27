@@ -4,7 +4,7 @@
    "part": "Ultrasound physics",
    "slug": "physics",
    "zip": "physics.zip",
-   "zip_bytes": 423845,
+   "zip_bytes": 423846,
    "chapters": [
     {
      "file": "01-nature-of-ultrasounds.html",
@@ -33,7 +33,7 @@
    "part": "Settings, orientation and manipulation",
    "slug": "orientation",
    "zip": "orientation.zip",
-   "zip_bytes": 243676,
+   "zip_bytes": 243677,
    "chapters": [
     {
      "file": "01-patient-position.html",

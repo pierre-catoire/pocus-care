@@ -168,9 +168,10 @@ def to_html(qmd_path, media_dir, stats):
     if refs:
         refs["class"] = "mh-references"
 
-    # Pandoc's "References" heading is h1 when reference-section-title is used; demote.
-    for h in soup.find_all("h1"):
-        h.name = "h2"
+    # Moodle shows the chapter title as h2: content headings start at h3.
+    shift = {"h1": "h3", "h2": "h3", "h3": "h4", "h4": "h5", "h5": "h6"}
+    for h in soup.find_all(list(shift)):
+        h.name = shift[h.name]
     return title, str(soup)
 
 
