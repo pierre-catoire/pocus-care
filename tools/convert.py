@@ -83,6 +83,8 @@ def to_html(qmd_path, media_dir, stats):
 
     # Media: images and GIF clips.
     for img in soup.find_all("img"):
+        if img.get("src", "").startswith("XXX"):
+            continue
         name, kind = convert_media(img.get("src", ""), media_dir, stats)
         if not name:
             continue
@@ -104,6 +106,17 @@ def to_html(qmd_path, media_dir, stats):
                 img["width"] = re.sub(r"\D", "", str(width))
             img.attrs.pop("style", None)
             stats["images"] += 1
+
+    # Author placeholders ("XXX") -> visible "Figure to come" box.
+    for img in soup.find_all("img", src=re.compile(r"^XXX")):
+        box = soup.new_tag("div")
+        box["class"] = "mh-placeholder"
+        box.string = "Figure to come"
+        img.replace_with(box)
+    for p in soup.find_all("p"):
+        if re.fullmatch(r"\[?\s*XXX\s*(figure|image)?\s*\]?", p.get_text(" ", strip=True), re.I):
+            p["class"] = "mh-placeholder"
+            p.string = "Figure to come"
 
     # Scheme-less external links (e.g. www.thepocusatlas.org).
     for a in soup.find_all("a", href=True):

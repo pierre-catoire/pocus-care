@@ -33,7 +33,7 @@
    "part": "Settings, orientation and manipulation",
    "slug": "orientation",
    "zip": "orientation.zip",
-   "zip_bytes": 243657,
+   "zip_bytes": 243676,
    "chapters": [
     {
      "file": "01-patient-position.html",
@@ -146,7 +146,7 @@
    "part": "Vessels and vascular procedures",
    "slug": "vascular",
    "zip": "vascular.zip",
-   "zip_bytes": 74830,
+   "zip_bytes": 74842,
    "chapters": [
     {
      "file": "01-identifying-vessels.html",
