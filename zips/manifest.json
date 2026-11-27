@@ -58,7 +58,7 @@
    "part": "Abdomen",
    "slug": "abdomen",
    "zip": "abdomen.zip",
-   "zip_bytes": 1647998,
+   "zip_bytes": 1647978,
    "chapters": [
     {
      "file": "01-fast-concept.html",
@@ -75,7 +75,7 @@
    "part": "Heart",
    "slug": "heart",
    "zip": "heart.zip",
-   "zip_bytes": 5365771,
+   "zip_bytes": 5365685,
    "chapters": [
     {
      "file": "01-heart-views.html",
@@ -108,7 +108,7 @@
    "part": "Lungs",
    "slug": "lungs",
    "zip": "lungs.zip",
-   "zip_bytes": 1125562,
+   "zip_bytes": 1125518,
    "chapters": [
     {
      "file": "01-lung-views.html",
@@ -129,7 +129,7 @@
    "part": "Bones and soft tissues",
    "slug": "bones-soft-tissues",
    "zip": "bones-soft-tissues.zip",
-   "zip_bytes": 1258251,
+   "zip_bytes": 1258233,
    "chapters": [
     {
      "file": "01-foreign-bodies.html",
@@ -146,7 +146,7 @@
    "part": "Vessels and vascular procedures",
    "slug": "vascular",
    "zip": "vascular.zip",
-   "zip_bytes": 74842,
+   "zip_bytes": 74821,
    "chapters": [
     {
      "file": "01-identifying-vessels.html",
